@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sabo:nemean_pelt"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "sabo:nemean_pelt"
+      }
+    ]
+  }
+}
